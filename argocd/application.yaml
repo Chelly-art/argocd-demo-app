@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/chelly-art/argocd-demo-app.git
+    repoURL: https://github.com/Chelly-art/argocd-demo-app.git
     targetRevision: main
     path: apps/nginx
   destination:
